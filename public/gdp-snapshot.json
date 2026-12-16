@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:19:43.635719+00:00",
+  "updated": "2026-12-16T20:04:01.745468+00:00",
   "countries": [
     {
       "id": "thessara",
@@ -9,7 +9,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "novara",
@@ -19,17 +19,17 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.25,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "zvlokiquix",
       "short_name": "Zvlokiquix",
-      "amount_euro": 435431178211.0,
+      "amount_euro": 437216446041.0,
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 11.02
+      "display_change": 0.41,
+      "comparison_hours": 20.75
     },
     {
       "id": "dechikely",
@@ -39,7 +39,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": -0.04,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "guangzhou",
@@ -49,17 +49,17 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.09,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "nordstjerne",
       "short_name": "Nordstjerne",
-      "amount_euro": 185092097106.0,
+      "amount_euro": 185628864187.0,
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 11.02
+      "display_change": 0.29,
+      "comparison_hours": 20.75
     },
     {
       "id": "rilicon",
@@ -69,7 +69,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "new-valdoria",
@@ -79,17 +79,17 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.02,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "ivroyia",
       "short_name": "Ivroyia",
-      "amount_euro": 149722316315.0,
+      "amount_euro": 149857066399.0,
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 11.02
+      "display_change": 0.09,
+      "comparison_hours": 20.75
     },
     {
       "id": "phasedoria",
@@ -99,7 +99,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.45,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "novo-albinia",
@@ -109,7 +109,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.42,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "pletho",
@@ -119,7 +119,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.04,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "jossman",
@@ -129,37 +129,37 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 11.02
+      "comparison_hours": 20.75
     },
     {
       "id": "north-dakoda",
       "short_name": "North Dakoda",
-      "amount_euro": 100150060985.0,
+      "amount_euro": 100120015967.0,
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 11.02
+      "display_change": -0.03,
+      "comparison_hours": 20.75
     },
     {
       "id": "militech-neuroniaco",
       "short_name": "Militech-Neuroniaco",
-      "amount_euro": 98530188281.0,
+      "amount_euro": 98421805074.0,
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 11.02
+      "display_change": -0.11,
+      "comparison_hours": 20.75
     },
     {
       "id": "the-holy-empire-of-deidadios",
       "short_name": "Deidadios",
-      "amount_euro": 23197377308.0,
+      "amount_euro": 23211295734.0,
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 11.02
+      "display_change": 0.06,
+      "comparison_hours": 20.75
     }
   ]
 }
