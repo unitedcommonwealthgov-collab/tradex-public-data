@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:16:40.265195+00:00",
+  "updated": "2026-12-20T14:40:33.259921+00:00",
   "countries": [
     {
       "id": "thessara",
@@ -9,7 +9,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.18,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "novara",
@@ -19,7 +19,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.23,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "zvlokiquix",
@@ -28,18 +28,18 @@
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.35,
-      "comparison_hours": 21.22
+      "display_change": 0.0,
+      "comparison_hours": 22.74
     },
     {
       "id": "dechikely",
       "short_name": "Dechikely",
-      "amount_euro": 337573609540.0,
+      "amount_euro": 337438580097.0,
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 21.22
+      "display_change": -0.04,
+      "comparison_hours": 22.74
     },
     {
       "id": "guangzhou",
@@ -49,7 +49,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.09,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "nordstjerne",
@@ -59,7 +59,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.29,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "rilicon",
@@ -69,17 +69,17 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": -0.02,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "new-valdoria",
       "short_name": "New Valdoria",
-      "amount_euro": 166808194193.0,
+      "amount_euro": 166824875012.0,
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 21.22
+      "display_change": 0.01,
+      "comparison_hours": 22.74
     },
     {
       "id": "ivroyia",
@@ -88,8 +88,8 @@
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.01,
-      "comparison_hours": 21.22
+      "display_change": 0.0,
+      "comparison_hours": 22.74
     },
     {
       "id": "phasedoria",
@@ -99,7 +99,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.39,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "novo-albinia",
@@ -109,7 +109,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.42,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "pletho",
@@ -119,7 +119,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.05,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "jossman",
@@ -129,7 +129,7 @@
       "change_7d": null,
       "change_30d": null,
       "display_change": 0.03,
-      "comparison_hours": 21.22
+      "comparison_hours": 22.74
     },
     {
       "id": "north-dakoda",
@@ -138,8 +138,8 @@
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": -0.03,
-      "comparison_hours": 21.22
+      "display_change": 0.0,
+      "comparison_hours": 22.74
     },
     {
       "id": "militech-neuroniaco",
@@ -148,8 +148,8 @@
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": -0.11,
-      "comparison_hours": 21.22
+      "display_change": 0.0,
+      "comparison_hours": 22.74
     },
     {
       "id": "the-holy-empire-of-deidadios",
@@ -158,8 +158,8 @@
       "change_24h": null,
       "change_7d": null,
       "change_30d": null,
-      "display_change": 0.08,
-      "comparison_hours": 21.22
+      "display_change": 0.0,
+      "comparison_hours": 22.74
     }
   ]
 }
