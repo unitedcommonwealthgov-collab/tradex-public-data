@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:15:48.414614+00:00",
+  "updated": "2026-12-28T08:20:33.683899+00:00",
   "countries": [
     {
       "id": "thessara",
@@ -8,8 +8,8 @@
       "change_24h": null,
       "change_7d": 0.6114,
       "change_30d": null,
-      "display_change": 0.14,
-      "comparison_hours": 22.62
+      "display_change": 0.0,
+      "comparison_hours": 22.84
     },
     {
       "id": "novara",
@@ -19,27 +19,27 @@
       "change_7d": 0.8426,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     },
     {
       "id": "zvlokiquix",
       "short_name": "Zvlokiquix",
-      "amount_euro": 455117097708.0,
+      "amount_euro": 456755519259.0,
       "change_24h": null,
-      "change_7d": 2.9575,
+      "change_7d": 3.3282,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 22.62
+      "display_change": 0.36,
+      "comparison_hours": 22.84
     },
     {
       "id": "dechikely",
       "short_name": "Dechikely",
       "amount_euro": 338755970521.0,
       "change_24h": null,
-      "change_7d": 0.4708,
+      "change_7d": 0.511,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     },
     {
       "id": "guangzhou",
@@ -49,27 +49,27 @@
       "change_7d": 0.3605,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     },
     {
       "id": "nordstjerne",
       "short_name": "Nordstjerne",
-      "amount_euro": 191656143414.0,
+      "amount_euro": 192192780615.0,
       "change_24h": null,
-      "change_7d": 2.0376,
+      "change_7d": 2.0274,
       "change_30d": null,
       "display_change": 0.28,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     },
     {
       "id": "rilicon",
       "short_name": "Rilicon",
-      "amount_euro": 175414564491.0,
+      "amount_euro": 175379481579.0,
       "change_24h": null,
       "change_7d": -0.08,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 22.62
+      "display_change": -0.02,
+      "comparison_hours": 22.84
     },
     {
       "id": "new-valdoria",
@@ -79,7 +79,7 @@
       "change_7d": 0.04,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     },
     {
       "id": "ivroyia",
@@ -89,17 +89,17 @@
       "change_7d": 0.07,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     },
     {
       "id": "phasedoria",
       "short_name": "Phasedoria",
       "amount_euro": 111272668357.0,
       "change_24h": null,
-      "change_7d": 3.0088,
+      "change_7d": 2.6086,
       "change_30d": null,
       "display_change": 0.31,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     },
     {
       "id": "novo-albinia",
@@ -109,27 +109,27 @@
       "change_7d": 1.6906,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     },
     {
       "id": "pletho",
       "short_name": "Pletho",
-      "amount_euro": 101206926383.0,
+      "amount_euro": 101257529846.0,
       "change_24h": null,
       "change_7d": 0.2002,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 22.62
+      "display_change": 0.05,
+      "comparison_hours": 22.84
     },
     {
       "id": "jossman",
       "short_name": "Jossman",
-      "amount_euro": 100782932018.0,
+      "amount_euro": 100813166897.0,
       "change_24h": null,
       "change_7d": 0.1201,
       "change_30d": null,
-      "display_change": 0.0,
-      "comparison_hours": 22.62
+      "display_change": 0.03,
+      "comparison_hours": 22.84
     },
     {
       "id": "north-dakoda",
@@ -138,8 +138,8 @@
       "change_24h": null,
       "change_7d": -0.1199,
       "change_30d": null,
-      "display_change": -0.03,
-      "comparison_hours": 22.62
+      "display_change": 0.0,
+      "comparison_hours": 22.84
     },
     {
       "id": "militech-neuroniaco",
@@ -148,8 +148,8 @@
       "change_24h": null,
       "change_7d": -0.4393,
       "change_30d": null,
-      "display_change": -0.11,
-      "comparison_hours": 22.62
+      "display_change": 0.0,
+      "comparison_hours": 22.84
     },
     {
       "id": "the-holy-empire-of-deidadios",
@@ -159,7 +159,7 @@
       "change_7d": 0.4207,
       "change_30d": null,
       "display_change": 0.0,
-      "comparison_hours": 22.62
+      "comparison_hours": 22.84
     }
   ]
 }
